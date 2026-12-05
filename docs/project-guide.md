@@ -5,6 +5,7 @@ CH1·CH2의 MLOps 개념을 정리하고 CPU 및 K3s GPU에서 같은 작은 학
 - [학습 정리](ch01-ch02.md): 수명주기, DevOps와의 차이, 성숙도, 구현과 개념의 대응.
 - [GPU 실행 가이드](gpu-runbook.md): e101/e102의 개별 GPU Job.
 - [검증 기록](verification.md): 실행한 검사와 아직 검증하지 않은 범위.
+- [e101·e102 GPU 테스트](gpu-test-e101-e102-2026-12-05.md): 두 노드 동시 GPU 실행 결과.
 - [초기 구현 계획](implementation-plan.md).
 
 ## 빠른 시작
